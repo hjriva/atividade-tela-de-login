@@ -1,0 +1,164 @@
+html,
+body {
+        height: 100%;
+
+    min-height: 100vh;
+    margin: 0;
+}
+
+body {
+background: linear-gradient(
+        to bottom,
+        #4B5685, #434375, #3F3E72, #301E52, #22082D
+    );
+   
+    color: #f4f8ff;
+    font-family: monospace;
+
+        display: flex;
+    justify-content: center;
+    align-items: center;
+
+    
+}
+
+h1 {
+    color: #556297;
+}
+a {
+    display: block;
+    text-decoration: none;
+    color: #638cac;
+}
+
+a:hover {
+    text-decoration: underline
+}
+
+input {
+    background-color: #11071800;
+    border-radius: 5px;
+    border: #3f3f74 solid 1px;
+    height: 30px;
+    width: 220px;
+    color: #f4f8ff;
+    font-family: monospace;
+    text-shadow: 2px 2px 4px #e8e3f1;
+}
+
+.campo {
+    margin: 15px 2px;
+}
+
+
+main {
+ 
+    display: grid;
+   grid-template-columns: auto auto;
+   align-items: start;
+   justify-items: center;
+   gap: 15px;
+   align-items: center;
+   justify-content: center;
+
+    height: 400px;
+    padding: 0px 0px 0px 15px;
+    border-radius: 5px;
+    background-color: #110718
+   
+}
+
+img {
+    height: 300px;
+    border-radius: 5px;
+}
+
+#entrar-botao {
+    background-color: #3f3f7400;
+    color: #638cac;
+    border-radius: 5px;
+    border: #2f1c50 solid 1px;
+    cursor: pointer; 
+    width: 220px;
+    height: 30px;
+    background-color: #2f1c50;
+    margin: 20px 0px 5px 0px;
+    
+    
+}
+
+#form-logar {
+    text-align: left;
+    background-color: #110718
+}
+
+#forgot-password {
+    margin-top: 15px;
+}
+
+#entrar-botao:hover {
+    color: white;
+    box-shadow: 1px 1px 10px #556297;
+    
+}
+
+section {
+    width: 300px;
+    
+    border-radius: 5px;
+    background: 
+    linear-gradient(to right, rgba(17, 7, 24, 0.95) 0%, transparent 50%),
+    url('photo_2026-06-13_18-07-16.jpg') center/cover no-repeat;
+    height: 400px;
+}
+
+@media (max-width: 599px) {
+
+
+    main {
+        grid-template-columns: auto;
+        grid-auto-flow: row;
+            min-height: 520px;
+        padding: 0px;
+        align-content: start;
+        
+
+    }
+
+  #form-logar {
+        order: 2;
+
+
+    }
+
+    section {
+        order: 1;
+        height: 200px;
+        padding: 0px;
+        background: url('photo_2026-06-13_18-07-16.jpg') top/cover no-repeat;
+                
+
+        
+    }
+
+    img {
+        height: inherit;
+    }
+    
+}
+
+@media (max-width: 299px) {
+    html, body {
+        overflow-x: auto;
+    }
+
+    body {
+        background: #4B5685;
+        justify-content: flex-start;
+        align-items: flex-start;
+    }
+
+    main {
+        min-width: 300px;
+    }
+}
